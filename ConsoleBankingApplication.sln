@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36310.24 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ConsoleBankingApplication", "ConsoleBankingApplication\ConsoleBankingApplication.csproj", "{FAC800DA-2589-41F7-A562-10F9A58C50B4}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FAC800DA-2589-41F7-A562-10F9A58C50B4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FAC800DA-2589-41F7-A562-10F9A58C50B4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FAC800DA-2589-41F7-A562-10F9A58C50B4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FAC800DA-2589-41F7-A562-10F9A58C50B4}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D1304226-6422-4222-833E-97142C59359C}
+	EndGlobalSection
+EndGlobal
